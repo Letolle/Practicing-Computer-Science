@@ -1,4 +1,4 @@
-A file organized to record what I know and don't know about coding and the field of Computer Science.
+A REPO organized to record what I know and don't know about coding and the field of Computer Science.
 Not sure about this whole self-studying thing, but I hope I get there to create the programs I always wanted to.\\
 1. Studying CS folder:
     holds all the small practices of various coding concepts
